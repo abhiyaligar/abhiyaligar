@@ -1,4 +1,4 @@
-# Abhishek Jitendra Yaligar
+# Abhishek J Yaligar
 
 **Full-Stack Developer · AI/ML Enthusiast** 
 
