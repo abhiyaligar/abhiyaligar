@@ -1,6 +1,9 @@
 # Abhishek J Yaligar
 
-**Full-Stack Developer · AI/ML Enthusiast** 
+**Full-Stack Developer · AI/ML Enthusiast**
+
+I build full-stack applications and explore practical applications of
+artificial intelligence and machine learning.
 
 ---
 
@@ -12,10 +15,7 @@
 
 ## 📫 Let's Connect
 
-Open to internships and collaboration —  
-Full-Stack, AI/ML Engineering, Are welcomed!
+I'm open to internships and collaborations in full-stack development
+and AI/ML engineering.
 
-**Check my pinned repos for code, demos, and docs.**  
-Happy coding! 🚀
-
-
+Check out my pinned repositories for source code, demos, and documentation.
